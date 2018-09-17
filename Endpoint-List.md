@@ -1,19 +1,32 @@
 *Endpoint List (WIP)* 
-----
-Endpoint list for all endpoints in this app. The following are the entities to be covered by the project endpoints. Based on this (probably not final) database design: https://imgur.com/Dg4KrRq
+-
+Endpoint list for all endpoints in this app. The following are the entities to be covered by the project endpoints. Based on this (probably not final) database design: 
+[imgur]https://imgur.com/Dg4KrRq
 * Users
 * Posts
 * Comments
 * Messages
 * Scores
 
-**Users**
-|Name   |Path       |Verb  |Description                     |HTTP Response|
-|-------|-----------|------|--------------------------------|-------------|
-|Index  |/users     |GET   |List all users.                 ||
-|New    |/users     |POST  |Create a new user.              ||
-|Show   |/users/{id}|GET   |Get user with a specific ID.    ||
-|Update |/users/{id}|PUT   |Update user with specific ID.   ||
-|Destroy|/users/{id}|DELETE|Delete a user withd specific ID.||
+Anything here is subject to change as most designs are not finalized but we require to work on them anyway.
+There may be new ideas that end up modifying (Most probably just adding to every entity endpoints' list) this tables.
+* **Users**
 
+|Name   |Path       |Verb  |Description                      |HTTP Response|
+| ----- | --------- | ---- | ------------------------------- | ----------- |
+|Index  |/users     |GET   |List all users.                  |             |
+|New    |/users     |POST  |Create a new user.               |             |
+|Show   |/users/{id}|GET   |Get user with a specific ID.     |             |
+|Update |/users/{id}|PUT   |Update user with a specific ID.  |             |
+|Destroy|/users/{id}|DELETE|Delete a user with a specific ID.|             |
+
+* **Posts**
+
+|Name   |Path                         |Verb  |Description                      |HTTP Response|
+| ----- | --------------------------- | ---- | ------------------------------- | ----------- |
+|Index  |/posts                       |GET   |List all posts.                  |             |
+|New    |/user/{userId}/posts         |POST  |Create a new post.               |             |
+|Show   |/user/{userId}/posts/{postId}|GET   |Get post with a specific ID.     |             |
+|Update |/user/{userId}/posts/{postId}|PUT   |Update post with a specific ID.  |             |
+|Destroy|/user/{userId}/posts/{postId}|DELETE|Delete a post with a specific ID.|             |
 
