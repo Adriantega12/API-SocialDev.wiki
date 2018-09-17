@@ -1,7 +1,6 @@
 *Endpoint List (WIP)* 
 -
-Endpoint list for all endpoints in this app. The following are the entities to be covered by the project endpoints. Based on this (probably not final) database design: 
-[imgur]https://imgur.com/Dg4KrRq
+Endpoint list for all endpoints in this app. The following are the entities to be covered by the project endpoints. Based on this (probably not final) database design: https://imgur.com/Dg4KrRq
 * Users
 * Posts
 * Comments
@@ -24,7 +23,7 @@ There may be new ideas that end up modifying (Most probably just adding to every
 
 |Name   |Path                          |Verb  |Description                      |HTTP Response|
 | ----- | ---------------------------- | ---- | ------------------------------- | ----------- |
-|Index  |/posts                        |GET   |List all posts.                  |             |
+|Index  |/users/{userId}/posts         |GET   |List all posts from a user       |             |
 |New    |/users/{userId}/posts         |POST  |Create a new post.               |             |
 |Show   |/users/{userId}/posts/{postId}|GET   |Get post with a specific ID.     |             |
 |Update |/users/{userId}/posts/{postId}|PUT   |Update post with a specific ID.  |             |
