@@ -22,11 +22,11 @@ There may be new ideas that end up modifying (Most probably just adding to every
 
 * **Posts**
 
-|Name   |Path                         |Verb  |Description                      |HTTP Response|
-| ----- | --------------------------- | ---- | ------------------------------- | ----------- |
-|Index  |/posts                       |GET   |List all posts.                  |             |
-|New    |/user/{userId}/posts         |POST  |Create a new post.               |             |
-|Show   |/user/{userId}/posts/{postId}|GET   |Get post with a specific ID.     |             |
-|Update |/user/{userId}/posts/{postId}|PUT   |Update post with a specific ID.  |             |
-|Destroy|/user/{userId}/posts/{postId}|DELETE|Delete a post with a specific ID.|             |
+|Name   |Path                          |Verb  |Description                      |HTTP Response|
+| ----- | ---------------------------- | ---- | ------------------------------- | ----------- |
+|Index  |/posts                        |GET   |List all posts.                  |             |
+|New    |/users/{userId}/posts         |POST  |Create a new post.               |             |
+|Show   |/users/{userId}/posts/{postId}|GET   |Get post with a specific ID.     |             |
+|Update |/users/{userId}/posts/{postId}|PUT   |Update post with a specific ID.  |             |
+|Destroy|/users/{userId}/posts/{postId}|DELETE|Delete a post with a specific ID.|             |
 
