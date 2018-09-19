@@ -29,7 +29,7 @@ There may be new ideas that end up modifying (Most probably just adding to every
 |Update |`/users/{userId}/posts/{postId}`|PUT   |Update post with a specific ID.  ||
 |Destroy|`/users/{userId}/posts/{postId}`|DELETE|Delete a post with a specific ID.||
 
-* **Comments*
+* **Comments**
 
 |Name   |Path                                                 |Verb  |Description                         |HTTP Response|
 | ----- | --------------------------------------------------- | ---- | -----------------------------------| - |
