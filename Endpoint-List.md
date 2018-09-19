@@ -65,7 +65,7 @@ There may be new ideas that end up modifying (Most probably just adding to every
 |Update |`/users/{userId}/messages/{messageId}`|PUT   |Update message from a user with an specific ID.||
 |Destroy|`/users/{userId}/messages/{messageId}`|DELETE|Delete a message with an specific ID.          ||
 
-* **Scores**
+* **Scores (SUPER WORK IN PROGRESS NO LO PELEN)**
 
 |Name   |Path                                             |Verb  |Description                                    |HTTP Response|
 | ----- | ----------------------------------------------- | ---- | ----------------------------------------------| - |
