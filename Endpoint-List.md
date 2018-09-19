@@ -9,6 +9,7 @@ Endpoint list for all endpoints in this app. The following are the entities to b
 
 Anything here is subject to change as most designs are not finalized but we require to work on them anyway.
 There may be new ideas that end up modifying (Most probably just adding to every entity endpoints' list) this tables.
+
 * **Users**
 
 |Name   |Path         |Verb  |Description                      |HTTP Response|
@@ -18,6 +19,21 @@ There may be new ideas that end up modifying (Most probably just adding to every
 |Show   |`/users/{id}`|GET   |Get user with a specific ID.     ||
 |Update |`/users/{id}`|PUT   |Update user with a specific ID.  ||
 |Destroy|`/users/{id}`|DELETE|Delete a user with a specific ID.||
+
+* **Emails**
+
+|Name   |Path                              |Verb  |Description                                    |HTTP Response|
+| ----- | -------------------------------- | ---- | ----------------------------------------------| - |
+|Index  |`/users/{userId}/emails`          |GET   |List all emails from a user.                   ||
+|New    |`/users/{userId}/emails`          |POST  |Post a new email to a user's profile.          ||
+|Show   |`/users/{userId}/emails/{emailId}`|GET   |Get an email from a user with a specific ID.   ||
+|Destroy|`/users/{userId}/emails/{emailId}`|DELETE|Delete an email from a user with a specific ID.||
+
+* **Users and Comments**
+
+|Name   |Path                      |Verb  |Description                      |HTTP Response|
+| ----- | ------------------------ | ---- | --------------------------------| - |
+|Index  |`/users/{userId}/comments`|GET   |List all comments made by a user.||
 
 * **Posts**
 
@@ -39,18 +55,24 @@ There may be new ideas that end up modifying (Most probably just adding to every
 |Update |`/users/{userId}/posts/{postId}/comments/{commentId}`|PUT   |Update comment with a specific ID.  ||
 |Destroy|`/users/{userId}/posts/{postId}/comments/{commentId}`|DELETE|Delete a comment with a specific ID.||
 
-* **Users and Comments**
-
-|Name   |Path                      |Verb  |Description                      |HTTP Response|
-| ----- | ------------------------ | ---- | --------------------------------| - |
-|Index  |`/users/{userId}/comments`|GET   |List all comments made by a user.||
-
 * **Messages**
 
 |Name   |Path                                  |Verb  |Description                                    |HTTP Response|
 | ----- | ------------------------------------ | ---- | ----------------------------------------------| - |
 |Index  |`/users/{userId}/messages`            |GET   |List all messages sent by a user.              ||
 |New    |`/users/{userId}/messages`            |POST  |Create a new message.                          ||
-|Show   |`/users/{userId}/messages/{messageId}`|GET   |Show a message from a user with an specific ID.||
+|Show   |`/users/{userId}/messages/{messageId}`|GET   |Get a message from a user with an specific ID. ||
 |Update |`/users/{userId}/messages/{messageId}`|PUT   |Update message from a user with an specific ID.||
 |Destroy|`/users/{userId}/messages/{messageId}`|DELETE|Delete a message with an specific ID.          ||
+
+* **Scores**
+
+|Name   |Path                                             |Verb  |Description                                    |HTTP Response|
+| ----- | ----------------------------------------------- | ---- | ----------------------------------------------| - |
+|Index  |`/users/{userId}/scores`                         |GET   |List all scores given by a user.               ||
+|Index  |`/users/{userId}/posts/{postId}/scores`          |GET   |List all scores given to a post.               ||
+|New    |`/users/{userId}/posts/{postId}/scores`          |POST  |Create a new message.                          ||
+|Show   |`/users/{userId}/posts/{postId}/scores/{scoreId}`|GET   |Get a score given by a user to a post.         ||
+|Update |`/users/{userId}/posts/{postId}/scores/{scoreId}`|PUT   |Update a score given by a user to a post.      ||
+|Destroy|`/users/{userId}/posts/{postId}/scores/{scoreId}`|DELETE|Delete a message with an specific ID.          ||
+
