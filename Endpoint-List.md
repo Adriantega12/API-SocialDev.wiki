@@ -29,6 +29,7 @@ There may be new ideas that end up modifying (Most probably just adding to every
 |Index  |`/users/{userId}/emails`          |GET   |List all emails from a user.                   ||
 |New    |`/users/{userId}/emails`          |POST  |Post a new email to a user's profile.          ||
 |Show   |`/users/{userId}/emails/{emailId}`|GET   |Get an email from a user with a specific ID.   ||
+|Update |`/users/{userId}/emails/{emailId}`|PUT   |Update a user email with an specific ID.       ||
 |Destroy|`/users/{userId}/emails/{emailId}`|DELETE|Delete an email from a user with a specific ID.||
 
 * **Posts**
