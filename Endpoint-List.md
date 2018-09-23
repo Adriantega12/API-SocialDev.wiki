@@ -33,23 +33,23 @@ There may be new ideas that end up modifying (Most probably just adding to every
 
 * **Posts**
 
-|Name   |Path                            |Verb  |Description                      |HTTP Response|
-| ----- | ------------------------------ | ---- | ------------------------------- | - |
-|Index  |`/users/{userId}/posts`         |GET   |List all posts from a user.      ||
-|New    |`/users/{userId}/posts`         |POST  |Create a new post.               ||
-|Show   |`/users/{userId}/posts/{postId}`|GET   |Get post with a specific ID.     ||
-|Update |`/users/{userId}/posts/{postId}`|PUT   |Update post with a specific ID.  ||
-|Destroy|`/users/{userId}/posts/{postId}`|DELETE|Delete a post with a specific ID.||
+|Name   |Path             |Verb  |Description                      |HTTP Response|
+| ----- | --------------- | ---- | ------------------------------- | - |
+|Index  |`/posts`         |GET   |List all posts from a user.      ||
+|New    |`/posts`         |POST  |Create a new post.               ||
+|Show   |`/posts/{postId}`|GET   |Get post with a specific ID.     ||
+|Update |`/posts/{postId}`|PUT   |Update post with a specific ID.  ||
+|Destroy|`/posts/{postId}`|DELETE|Delete a post with a specific ID.||
 
 * **Comments**
 
-|Name   |Path                                                 |Verb  |Description                         |HTTP Response|
-| ----- | --------------------------------------------------- | ---- | -----------------------------------| - |
-|Index  |`/users/{userId}/posts/{postId}/comments`            |GET   |List all comments from a post.      ||
-|New    |`/users/{userId}/posts/{postId}/comments`            |POST  |Create a new comment.               ||
-|Show   |`/users/{userId}/posts/{postId}/comments/{commentId}`|GET   |Get comment with a specific ID.     ||
-|Update |`/users/{userId}/posts/{postId}/comments/{commentId}`|PUT   |Update comment with a specific ID.  ||
-|Destroy|`/users/{userId}/posts/{postId}/comments/{commentId}`|DELETE|Delete a comment with a specific ID.||
+|Name   |Path                                  |Verb  |Description                         |HTTP Response|
+| ----- | ------------------------------------ | ---- | -----------------------------------| - |
+|Index  |`/posts/{postId}/comments`            |GET   |List all comments from a post.      ||
+|New    |`/posts/{postId}/comments`            |POST  |Create a new comment.               ||
+|Show   |`/posts/{postId}/comments/{commentId}`|GET   |Get comment with a specific ID.     ||
+|Update |`/posts/{postId}/comments/{commentId}`|PUT   |Update comment with a specific ID.  ||
+|Destroy|`/posts/{postId}/comments/{commentId}`|DELETE|Delete a comment with a specific ID.||
 
 * **Messages**
 
