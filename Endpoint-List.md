@@ -12,13 +12,15 @@ There may be new ideas that end up modifying (Most probably just adding to every
 
 * **Users**
 
-|Name   |Path         |Verb  |Description                      |HTTP Response|
-| ----- | ----------- | ---- | ------------------------------- | - |
-|Index  |`/users`     |GET   |List all users.                  ||
-|New    |`/users`     |POST  |Create a new user.               ||
-|Show   |`/users/{id}`|GET   |Get user with a specific ID.     ||
-|Update |`/users/{id}`|PUT   |Update user with a specific ID.  ||
-|Destroy|`/users/{id}`|DELETE|Delete a user with a specific ID.||
+|Name         |Path                      |Verb  |Description                      |HTTP Response|
+| ----------- | ------------------------ | ---- | ------------------------------- | - |
+|List users   |`/users`                  |GET   |List all users.                  ||
+|New  user    |`/users`                  |POST  |Create a new user.               ||
+|Show user    |`/users/{id}`             |GET   |Get user with a specific ID.     ||
+|Update user  |`/users/{id}`             |PUT   |Update user with a specific ID.  ||
+|Destroy user |`/users/{id}`             |DELETE|Delete a user with a specific ID.||
+|List posts   |`/users/{userId}/posts`   |GET   |List all posts from a user.      ||
+|List comments|`/users/{userId}/comments`|GET   |List all comments made by a user.||
 
 * **Emails**
 
@@ -28,12 +30,6 @@ There may be new ideas that end up modifying (Most probably just adding to every
 |New    |`/users/{userId}/emails`          |POST  |Post a new email to a user's profile.          ||
 |Show   |`/users/{userId}/emails/{emailId}`|GET   |Get an email from a user with a specific ID.   ||
 |Destroy|`/users/{userId}/emails/{emailId}`|DELETE|Delete an email from a user with a specific ID.||
-
-* **Users and Comments**
-
-|Name   |Path                      |Verb  |Description                      |HTTP Response|
-| ----- | ------------------------ | ---- | --------------------------------| - |
-|Index  |`/users/{userId}/comments`|GET   |List all comments made by a user.||
 
 * **Posts**
 
