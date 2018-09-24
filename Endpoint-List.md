@@ -62,14 +62,24 @@ There may be new ideas that end up modifying (Most probably just adding to every
 |Update |`/users/{userId}/messages/{messageId}`|PUT   |Update message from a user with an specific ID.||
 |Destroy|`/users/{userId}/messages/{messageId}`|DELETE|Delete a message with an specific ID.          ||
 
+* **Friendship**
+
+|Name   |Path                                    |Verb  |Description                              |HTTP Response|
+| ----- | -------------------------------------- | ---- | ----------------------------------------| - |
+|Index  |`/users/{userId}/friendships`           |GET   |List all existing friendships for a user.||
+|New    |`/users/{userId}/friendships`           |POST  |Create a new friendship for a user.      ||
+|Show   |`/users/{userId}/friendships/{friendId}`|GET   |Get a specific friendship of the user.   ||
+|Update |`/users/{userId}/friendships/{friendId}`|PUT   |Update a friendship of a user.           ||
+|Destroy|`/users/{userId}/friendships/{friendId}`|DELETE|Delete a friendship of a user.           ||
+
 * **Scores (SUPER WORK IN PROGRESS NO LO PELEN)**
 
-|Name   |Path                                             |Verb  |Description                                    |HTTP Response|
-| ----- | ----------------------------------------------- | ---- | ----------------------------------------------| - |
-|Index  |`/users/{userId}/scores`                         |GET   |List all scores given by a user.               ||
-|Index  |`/users/{userId}/posts/{postId}/scores`          |GET   |List all scores given to a post.               ||
-|New    |`/users/{userId}/posts/{postId}/scores`          |POST  |Create a new message.                          ||
-|Show   |`/users/{userId}/posts/{postId}/scores/{scoreId}`|GET   |Get a score given by a user to a post.         ||
-|Update |`/users/{userId}/posts/{postId}/scores/{scoreId}`|PUT   |Update a score given by a user to a post.      ||
-|Destroy|`/users/{userId}/posts/{postId}/scores/{scoreId}`|DELETE|Delete a message with an specific ID.          ||
+|Name   |Path                              |Verb  |Description                                    |HTTP Response|
+| ----- | -------------------------------- | ---- | ----------------------------------------------| - |
+|Index  |`/users/{userId}/scores`          |GET   |List all scores given by a user.               ||
+|Index  |`/posts/{postId}/scores`          |GET   |List all scores given to a post.               ||
+|New    |`/posts/{postId}/scores`          |POST  |Create a new message.                          ||
+|Show   |`/posts/{postId}/scores/{scoreId}`|GET   |Get a score given by a user to a post.         ||
+|Update |`/posts/{postId}/scores/{scoreId}`|PUT   |Update a score given by a user to a post.      ||
+|Destroy|`/posts/{postId}/scores/{scoreId}`|DELETE|Delete a message with an specific ID.          ||
 
