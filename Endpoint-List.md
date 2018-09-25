@@ -42,23 +42,23 @@ There may be new ideas that end up modifying (Most probably just adding to every
 
 * **Comments**
 
-|Name   |Path                                  |Verb  |Description                         |
-| ----- | ------------------------------------ | ---- | -----------------------------------|
-|Index  |`/posts/{postId}/comments`            |GET   |List all comments from a post.      |
-|New    |`/posts/{postId}/comments`            |POST  |Create a new comment.               |
-|Show   |`/posts/{postId}/comments/{commentId}`|GET   |Get comment with a specific ID.     |
-|Update |`/posts/{postId}/comments/{commentId}`|PUT   |Update comment with a specific ID.  |
-|Destroy|`/posts/{postId}/comments/{commentId}`|DELETE|Delete a comment with a specific ID.|
+|Name   |Path                   |Verb  |Description                         |
+| ----- | --------------------- | ---- | -----------------------------------|
+|Index  |`/comments`            |GET   |List all comments from a post.      |
+|New    |`/comments`            |POST  |Create a new comment.               |
+|Show   |`/comments/{commentId}`|GET   |Get comment with a specific ID.     |
+|Update |`/comments/{commentId}`|PUT   |Update comment with a specific ID.  |
+|Destroy|`/comments/{commentId}`|DELETE|Delete a comment with a specific ID.|
 
 * **Messages**
 
-|Name   |Path                                  |Verb  |Description                                    |
-| ----- | ------------------------------------ | ---- | ----------------------------------------------|
-|Index  |`/users/{userId}/messages`            |GET   |List all messages sent by a user.              |
-|New    |`/users/{userId}/messages`            |POST  |Create a new message.                          |
-|Show   |`/users/{userId}/messages/{messageId}`|GET   |Get a message from a user with an specific ID. |
-|Update |`/users/{userId}/messages/{messageId}`|PUT   |Update message from a user with an specific ID.|
-|Destroy|`/users/{userId}/messages/{messageId}`|DELETE|Delete a message with an specific ID.          |
+|Name   |Path                   |Verb  |Description                                    |
+| ----- | --------------------- | ---- | ----------------------------------------------|
+|Index  |`/messages`            |GET   |List all messages sent by a user.              |
+|New    |`/messages`            |POST  |Create a new message.                          |
+|Show   |`/messages/{messageId}`|GET   |Get a message from a user with an specific ID. |
+|Update |`/messages/{messageId}`|PUT   |Update message from a user with an specific ID.|
+|Destroy|`/messages/{messageId}`|DELETE|Delete a message with an specific ID.          |
 
 * **Friendship**
 
