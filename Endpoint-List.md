@@ -19,8 +19,6 @@ There may be new ideas that end up modifying (Most probably just adding to every
 |Show user            |`/users/{id}`             |GET   |Get user with a specific ID.     ||
 |Update user          |`/users/{id}`             |PUT   |Update user with a specific ID.  ||
 |Destroy user         |`/users/{id}`             |DELETE|Delete a user with a specific ID.||
-|Index user's posts   |`/users/{userId}/posts`   |GET   |List all posts from a user.      ||
-|Index user's comments|`/users/{userId}/comments`|GET   |List all comments made by a user.||
 
 * **Emails**
 
