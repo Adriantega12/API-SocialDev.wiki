@@ -70,14 +70,32 @@ There may be new ideas that end up modifying (Most probably just adding to every
 |Update |`/users/{userId}/friendships/{friendId}`|PUT   |Update a friendship of a user.           |
 |Destroy|`/users/{userId}/friendships/{friendId}`|DELETE|Delete a friendship of a user.           |
 
-* **Scores (SUPER WORK IN PROGRESS NO LO PELEN)**
+* **Scores**
 
-|Name   |Path                              |Verb  |Description                                    |
-| ----- | -------------------------------- | ---- | ----------------------------------------------|
-|Index  |`/users/{userId}/scores`          |GET   |List all scores given by a user.               |
-|Index  |`/posts/{postId}/scores`          |GET   |List all scores given to a post.               |
-|New    |`/posts/{postId}/scores`          |POST  |Create a new message.                          |
-|Show   |`/posts/{postId}/scores/{scoreId}`|GET   |Get a score given by a user to a post.         |
-|Update |`/posts/{postId}/scores/{scoreId}`|PUT   |Update a score given by a user to a post.      |
-|Destroy|`/posts/{postId}/scores/{scoreId}`|DELETE|Delete a message with an specific ID.          |
+|Name   |Path               |Verb  |Description                              |
+| ----- | ----------------- | ---- | --------------------------------------- |
+|Index  |`/scores`          |GET   |List all scores.                         |
+|New    |`/scores`          |POST  |Create a new score on a post.            |
+|Show   |`/scores/{scoreId}`|GET   |Get a score given by a user to a post.   |
+|Update |`/scores/{scoreId}`|PUT   |Update a score given by a user to a post.|
+|Destroy|`/scores/{scoreId}`|DELETE|Delete a score with an specific ID.      |
 
+* **Roles**
+
+|Name   |Path             |Verb  |Description       |
+| ----- | --------------- | ---- | ---------------- |
+|Index  |`/roles`         |GET   |List all roles.   |
+|New    |`/roles`         |POST  |Create a new role.|
+|Show   |`/roles/{roleId}`|GET   |Get a role.       |
+|Update |`/roles/{roleId}`|PUT   |Update a role.    |
+|Destroy|`/roles/{roleId}`|DELETE|Delete a role.    |
+
+* **Attachments**
+
+|Name   |Path                         |Verb  |Description             |
+| ----- | --------------------------- | ---- | ---------------------- |
+|Index  |`/attachments`               |GET   |List all attachments.   |
+|New    |`/attachments`               |POST  |Create a new attachment.|
+|Show   |`/attachments/{attachmentId}`|GET   |Get an attachment.      |
+|Update |`/attachments/{attachmentId}`|PUT   |Update an attachment.   |
+|Destroy|`/attachments/{attachmentId}`|DELETE|Delete an attachment.   |
