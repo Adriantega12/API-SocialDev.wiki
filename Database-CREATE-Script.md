@@ -36,6 +36,16 @@ CREATE TABLE IF NOT EXISTS `SocialDev`.`roles` (
   PRIMARY KEY (`id`))
 ENGINE = InnoDB;
 
+--
+-- Dumping data for table `roles`
+--
+
+LOCK TABLES `roles` WRITE;
+/*!40000 ALTER TABLE `roles` DISABLE KEYS */;
+INSERT INTO `roles` VALUES (1,'admin',1,1,1,1,1,1,1),(2,'user',1,1,1,1,0,0,0);
+/*!40000 ALTER TABLE `roles` ENABLE KEYS */;
+UNLOCK TABLES;
+
 
 -- -----------------------------------------------------
 -- Table `SocialDev`.`users`
